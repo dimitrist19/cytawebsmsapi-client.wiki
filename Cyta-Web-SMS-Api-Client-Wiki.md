@@ -1,5 +1,3 @@
-# Cyta Web SMS Api Client Wiki
-
 Welcome to the Cyta Web SMS Api Client wiki!
 
 Navigate using the table below:
