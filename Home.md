@@ -4,5 +4,5 @@ Navigate using the table below:
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Usage Examples](#)                                   | Usage Examples of the Client                                 |
-| [How to Use](#)                                       | Instructions on how to set up and use the Client              |
+| [How to Use](https://github.com/dimitrist19/cytawebsmsapi-client/wiki/How-to-Use) | Instructions on how to set up and use the Client      |
+| [Usage Examples](https://github.com/dimitrist19/cytawebsmsapi-client/wiki/Usage-Examples)| Usage Examples of the Client                   |
